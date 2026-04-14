@@ -1,0 +1,78 @@
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f8fafc;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Checkbox corporativo */
+.task-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #2563eb;
+}
+
+/* Texto */
+.task-text {
+  flex: 1;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.task-text.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Etiqueta de prioridad */
+.priority-tag {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  text-transform: capitalize;
+}
+
+.priority-tag.low {
+  background: #16a34a;
+}
+
+.priority-tag.medium {
+  background: #f59e0b;
+}
+
+.priority-tag.high {
+  background: #dc2626;
+}
+
+/* Botones de estado (Low / Med / High / Editar) */
+.priority-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.priority-btn {
+  min-width: 60px;
+  height: 32px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #1f2937;          /* gris oscuro */
+  background-color: #e5e7eb; /* gris suave */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.priority-btn:hover {
+  background-color: #d1d5db; /* gris suave hover */
+}
